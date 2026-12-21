@@ -12,7 +12,7 @@ A pasta `material-pedro-vasconcelos/` guarda programas de apoio do professor Ped
 ## Estrutura de pastas
 ```text
 trabalho-linguagens-de-programacao/   questões 2 a 8 do trabalho (uma função por arquivo)
-listas/                               listas 2 a 6, lista de IO, mônadas, tipos de dados, raciocínio sobre programas (com QuickCheck), ordenação
+listas/                               listas 2 a 6, lista de IO, mônadas, tipos de dados, raciocínio sobre programas (com QuickCheck), ordenação; enunciados da lista de exercícios básicos em PDF
 avaliacoes/                           AP1 (duas versões), revisões de AP1 a AP3, AP3 e sua questão 6, prova de 2014 (questões 1 a 3)
 exercicios-basicos/                   fatorial, maior/menor de três, mdc, primos, triangular; enunciados.txt
 exercicios-listas/                    binário, concatenação, inserção, inversão, length com foldl/foldr, mínimo, soma de dígitos, união; enunciados.txt
